@@ -40,4 +40,4 @@ Matriz de Comparação de Preços EC2 (On-Demand vs. Spot).
 
 Assinatura do Responsável pelo Projeto:
 
-[Seu Nome Completo]
+CARLOS EDUARDO OLIVEIRA RAMOS
